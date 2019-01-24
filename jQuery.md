@@ -1,0 +1,1 @@
+jQuery est une bibliothèque JavaScript libre et multiplateforme créée pour faciliter l'écriture de scripts côté client dans le code HTML des pages web. La première version est lancée en janvier 2006 par John Resig. La bibliothèque contient notamment les fonctionnalités suivantes : parcours et modification du DOM ; Wikipédia
